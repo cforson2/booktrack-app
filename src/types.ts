@@ -7,7 +7,7 @@ export type View = 'home' | 'list' | 'signin' | 'signup';
 //
 // Example:
 //
-// export interface Product {
+// export interface Book {
 //   id: number;
 //   created_at: string;
 //   user_id: string;
@@ -19,9 +19,20 @@ export type View = 'home' | 'list' | 'signin' | 'signup';
 //   description: string;
 // }
 
-export interface Product {
+export interface Book {
   id: number;
   created_at: string;
   user_id: string;
-  // TODO: add your 5+ fields here
+
+  title: string;
+  author: string;
+  genre: string;
+
+  highlight: string | null;
+  theme: string | null;
+
+  page_count: number | null;
+  rating: number | null;
+
+  reading_status: 'interested' | 'reading' | 'finished';
 }
